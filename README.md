@@ -32,8 +32,16 @@ Timestamps, commands, ports and plain numbers are left alone. Person names are n
 
 **Firefox:** for a quick try, use `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on** → `masker-extension/manifest.json`. For a permanent install you need Firefox Developer Edition or Nightly: set `xpinstall.signatures.required` to `false` in `about:config`, build the package and install it from `about:addons` → **Install Add-on From File**.
 
+macOS / Linux:
+
 ```bash
 cd masker-extension && zip -r -FS ../masker.xpi manifest.json masker.js popup.html popup.css popup.js icons $(ls config.local.json 2>/dev/null)
+```
+
+Windows 10 / 11 (Command Prompt or PowerShell, uses the built-in `tar`). Add `config.local.json` to the end of the list if you have one:
+
+```bat
+cd masker-extension && tar --format=zip -cf ..\masker.xpi manifest.json masker.js popup.html popup.css popup.js icons
 ```
 
 ## Organisation defaults
