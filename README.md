@@ -28,17 +28,17 @@ Timestamps, commands, ports and plain numbers are left alone. Person names are n
 
 ## Install
 
-**Chrome, Brave, Edge:** open `chrome://extensions` (or `brave://extensions`), turn on Developer mode, click **Load unpacked** and pick the `maskele-extension` folder.
+**Chrome, Brave, Edge:** open `chrome://extensions` (or `brave://extensions`), turn on Developer mode, click **Load unpacked** and pick the `masker-extension` folder.
 
-**Firefox:** for a quick try, use `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on** → `maskele-extension/manifest.json`. For a permanent install you need Firefox Developer Edition or Nightly: set `xpinstall.signatures.required` to `false` in `about:config`, build the package and install it from `about:addons` → **Install Add-on From File**.
+**Firefox:** for a quick try, use `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on** → `masker-extension/manifest.json`. For a permanent install you need Firefox Developer Edition or Nightly: set `xpinstall.signatures.required` to `false` in `about:config`, build the package and install it from `about:addons` → **Install Add-on From File**.
 
 ```bash
-cd maskele-extension && zip -r -FS ../masker.xpi manifest.json masker.js popup.html popup.css popup.js icons $(ls config.local.json 2>/dev/null)
+cd masker-extension && zip -r -FS ../masker.xpi manifest.json masker.js popup.html popup.css popup.js icons $(ls config.local.json 2>/dev/null)
 ```
 
 ## Organisation defaults
 
-To pre-fill the custom list and internal domains for your company, copy `maskele-extension/config.example.json` to `config.local.json` and edit it. That file is git-ignored. Everything can also be changed in the Settings tab.
+To pre-fill the custom list and internal domains for your company, copy `masker-extension/config.example.json` to `config.local.json` and edit it. That file is git-ignored. Everything can also be changed in the Settings tab.
 
 ## Notes
 
