@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "customList": [
+    "ORG: Example Corporation | Example Corp | EXCO"
+  ],
+  "internalDomains": ["example.com", "example.internal"],
+  "previousCustomLists": []
+}
