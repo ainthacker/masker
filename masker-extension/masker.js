@@ -120,7 +120,7 @@
     { id: 'PHONE', label: 'Phone numbers' },
     { id: 'CARD', label: 'Credit card numbers' },
     { id: 'IBAN', label: 'IBAN' },
-    { id: 'NATIONAL_ID', label: 'National IDs', hint: 'Turkish TC Kimlik No, Azerbaijani FIN code' },
+    { id: 'NATIONAL_ID', label: 'National IDs' },
     { id: 'IP', label: 'IP addresses', hint: 'IPv4 and IPv6' },
     { id: 'LOG_FIELDS', label: 'Log fields (QRadar / CEF / Windows)', hint: 'user, host, domain, process, organisation, session / request / trace IDs, CSRF, cookies' },
     { id: 'FREE_TEXT', label: 'Users and hosts in free text', hint: 'profile paths, DOMAIN\\user, Windows SIDs, internal domains, hostname prefixes' },
