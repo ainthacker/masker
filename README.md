@@ -21,7 +21,7 @@ When the AI answers, paste the answer into the **Unmask** tab to get the real va
 - Passwords and secrets in `key=value` / JSON, API keys, JWTs, `Authorization` headers, cookies, webhook URLs, private keys
 - Log fields from QRadar, CEF and Windows events: users, hosts, domains, processes, organisation names, session / request / trace IDs
 - Users and hosts in free text: profile paths, `DOMAIN\user`, Windows SIDs, syslog header hosts, hosts under your internal domains or hostname prefixes
-- Turkish national IDs and Azerbaijani FIN codes
+- national IDs
 - Anything you add to the custom list (people, companies, project names)
 
 Timestamps, commands, ports and plain numbers are left alone. Person names are not detected unless they are in the custom list.
